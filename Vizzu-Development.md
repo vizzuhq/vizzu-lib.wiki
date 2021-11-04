@@ -8,7 +8,7 @@ In case you have something else in mind, that's awesome and we are very interest
 
 If you would like to discuss something or you have any questions or ideas please contact us at our Slack #dev channel (see [Contact](https://github.com/vizzuhq/vizzu-lib#contact)).
 
-### For Javascript developers
+## For Javascript developers
 
 Despite Vizzu's core being written in C++, there are a lot of ways you can contribute:
 * fix [issues](https://github.com/vizzuhq/vizzu-lib/issues) with JS API
@@ -16,11 +16,11 @@ Despite Vizzu's core being written in C++, there are a lot of ways you can contr
 * create [howtos](Roadmap#planned-exampleshowtos)
 * or just build on Vizzu and create an app or dataviz. We'd love to see what you build and assist you along the way if you need any help.
 
-### For C++ developers
-
+## For C++ developers
+ 
 Check out our [roadmap](Roadmap#planned-core-features) for planned features.
 
-### For others
+## For others
 
 We would be happy to see Vizzu become available in a growing number of different environments.
 We'd very much appreciate your help in the following: 
@@ -30,7 +30,7 @@ We'd very much appreciate your help in the following:
 
 See [planned bindings and integrations](Roadmap#planned-bindingsintegrations).
 
-## Issues
+# Issues
 
 You can find our open issues in the project's [issue tracker](https://github.com/vizzuhq/vizzu-lib/issues).
 Please let us know if you find any issues or have any feature requests there. 
