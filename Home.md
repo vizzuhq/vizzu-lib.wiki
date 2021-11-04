@@ -20,7 +20,7 @@ Despite Vizzu's core being written in C++, there are a lot of ways you can contr
 
 ### For C++ developers
 
-Check out or [roadmap](https://github.com/vizzuhq/vizzu-lib/wiki/Home/_edit#road-map-core) for planned features.
+Check out or [roadmap](#road-map-core) for planned features.
 
 ### Other
 
@@ -30,7 +30,7 @@ We'd very much appreciate your help in the following:
 * Integrations for different software
 * Connectors to data sources, databases
 
-(see https://github.com/vizzuhq/vizzu-lib/wiki/Home/_edit#planned-bindingsintegrations)
+See [[#planned-bindingsintegrations]].
 
 ## Issues
 
