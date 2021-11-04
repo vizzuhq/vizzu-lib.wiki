@@ -22,7 +22,7 @@ Despite Vizzu's core being written in C++, there are a lot of ways you can contr
 
 Check out our [roadmap](#road-map-core) for planned features.
 
-### Other
+### Others
 
 We would be happy to see Vizzu become available in a growing number of different environments.
 We'd very much appreciate your help in the following: 
