@@ -110,9 +110,9 @@ Please let us know if you find any issues or have any feature requests there.
 
 You can find information about how to work on the project in the following guides:
 
-* [Building the project](project/build.md)
-* [Testing the project](test/test.md)
-* [Generating documentation](docs/build.md)
+* [Building the project](https://github.com/vizzuhq/vizzu-lib/blob/main/project/build.md)
+* [Testing the project](https://github.com/vizzuhq/vizzu-lib/blob/main/test/test.md)
+* [Generating documentation](https://github.com/vizzuhq/vizzu-lib/blob/main/docs/build.md)
 
 Feel free to fork the project and send us a pull request. Any contribution you make is greatly appreciated.
 
