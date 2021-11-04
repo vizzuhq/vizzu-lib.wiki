@@ -2,7 +2,7 @@ This page contains information for contributors. If you are looking for informat
 
 **Welcome Vizzu Contributor!**
 
-[Roadmap page](Roadmap) is a comprehensive list of tasks we want to do in the future.  
+Our [Roadmap page](Roadmap) is a comprehensive list of tasks we want to do in the future.  
 It is a good place to start if you want to contribute to Vizzu.
 In case you have something else in mind, that's awesome and we are very interested in hearing about it.
 
