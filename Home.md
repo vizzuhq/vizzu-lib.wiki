@@ -2,31 +2,30 @@
 
 This page contains information for contributors. If you are looking for information about how to use Vizzu, please visit our [documentation site](lib.vizzuhq.com).
 
-Welcome Vizzu Contributor!
+**Welcome Vizzu Contributor!**
 
-Here we tried to prepare a comprehensive list of tasks we plan to do in the future.  
-If you are planning to contribute to Vizzu, check out if you find anything interesting for you,
-or if you already have anything else in mind, we are really interested in hearing about it.
+Below is a comprehensive list of tasks we want to do in the future.  
+It is a good place to start if you want to contribute to Vizzu.
+In case you have something else in mind, that's awesome and we are very interested in hearing about it.
 
-If you would like to discuss or have any questions about any of these tasks, or other features,
-addons ideas you may have, contact us at our Slack #dev channel (see [Contact](README.md#contact)).
+If you would like to discuss something or you have any questions or ideas please contact us at our Slack #dev channel (see [Contact](README.md#contact)).
 
 ### For Javascript developers
 
-Despite of Vizzu core is written in C++, there are a lot of ways you could contributor as a Javascript developer:
+Despite Vizzu's core being written in C++, there are a lot of ways you can contribute:
 * fix [issues](https://github.com/vizzuhq/vizzu-lib/wiki/Home/_edit#issues) with JS API
 * create [addons](https://github.com/vizzuhq/vizzu-lib/wiki/Home/_edit#planned-addons-js)
 * create [howtos](https://github.com/vizzuhq/vizzu-lib/wiki/Home/_edit#planned-exampleshowtos)
-* or just build on Vizzu and create an app or dataviz using it.
+* or just build on Vizzu and create an app or dataviz. We'd love to see what you build and assist you along the way if you need any help.
 
 ### For C++ developers
 
-Check out or [roadmap](https://github.com/vizzuhq/vizzu-lib/wiki/Home/_edit#road-map-core) for planned core features.
+Check out or [roadmap](https://github.com/vizzuhq/vizzu-lib/wiki/Home/_edit#road-map-core) for planned features.
 
 ### Other
 
-We would be happy if Vizzu would be available in a growing number of different environments.
-Where you can help in this dream is to create 
+We would be happy to see Vizzu become available in a growing number of different environments.
+We'd very much appreciate your help in the following: 
 * Bindings for different programming languages
 * Integrations for different software
 * Connectors to data sources, databases
@@ -42,16 +41,16 @@ Please let us know if you find any issues or have any feature requests there.
 * Multi-chart support:
   * multiple charts on the same canvas
   * common dataset for multiple charts
-  * Nested char support (complete chart inside chart marker, e.g. scatter-plot with piecharts as markers)
+  * Nested chart support (complete chart inside chart marker, e.g. scatter-plot with piecharts as markers)
 * Data:
   * Various data aggregation methods (min, max, mean, sum, sumif(filter), deviance, ...)
   * Time-series handling (auto-detection of time/date data series, aggregate by day/month/etc)
   * Database interface/data binding
 * Animation: 
   * staggering
-  * support animation between charts using different data series
+  * support animation between charts that use different data series
 * Legend 
-  * layout positioning
+  * layout positioning options
   * item sorting
 * Plot
   * Map support
@@ -117,7 +116,7 @@ You can find information about how to work on the project in the following guide
 
 Feel free to fork the project and send us a pull request. Any contribution you make is greatly appreciated.
 
-If you have any questions regarding Vizzu development, contact us at our Slack #dev channel (see [Contact](https://github.com/vizzuhq/vizzu-lib#contact)).
+If you have any questions regarding Vizzu development, contact us at our Slack #dev channel (see [Contact](README.md#contact)).
 
 # Nightly builds 
 
