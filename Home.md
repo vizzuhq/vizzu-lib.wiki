@@ -4,7 +4,7 @@ This page contains information for contributors. If you are looking for informat
 
 **Welcome Vizzu Contributor!**
 
-Below is a comprehensive list of tasks we want to do in the future.  
+[Roadmap page](Roadmap) is a comprehensive list of tasks we want to do in the future.  
 It is a good place to start if you want to contribute to Vizzu.
 In case you have something else in mind, that's awesome and we are very interested in hearing about it.
 
@@ -13,7 +13,7 @@ If you would like to discuss something or you have any questions or ideas please
 ### For Javascript developers
 
 Despite Vizzu's core being written in C++, there are a lot of ways you can contribute:
-* fix [issues](#issues) with JS API
+* fix [issues](https://github.com/vizzuhq/vizzu-lib/issues) with JS API
 * create [addons](Roadmap#planned-addons-js)
 * create [howtos](Roadmap#planned-exampleshowtos)
 * or just build on Vizzu and create an app or dataviz. We'd love to see what you build and assist you along the way if you need any help.
