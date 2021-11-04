@@ -1,5 +1,3 @@
-# Vizzu Development 
-
 This page contains information for contributors. If you are looking for information about how to use Vizzu, please visit our [documentation site](https://lib.vizzuhq.com).
 
 **Welcome Vizzu Contributor!**
