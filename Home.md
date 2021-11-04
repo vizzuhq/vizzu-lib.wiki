@@ -14,8 +14,8 @@ If you would like to discuss something or you have any questions or ideas please
 
 Despite Vizzu's core being written in C++, there are a lot of ways you can contribute:
 * fix [issues](#issues) with JS API
-* create [addons](#planned-addons-js)
-* create [howtos](#planned-exampleshowtos)
+* create [addons](Roadmap#planned-addons-js)
+* create [howtos](Roadmap#planned-exampleshowtos)
 * or just build on Vizzu and create an app or dataviz. We'd love to see what you build and assist you along the way if you need any help.
 
 ### For C++ developers
@@ -30,7 +30,7 @@ We'd very much appreciate your help in the following:
 * Integrations for different software
 * Connectors to data sources, databases
 
-See [planned bindings and integrations](#planned-bindingsintegrations).
+See [planned bindings and integrations](Roadmap#planned-bindingsintegrations).
 
 ## Issues
 
