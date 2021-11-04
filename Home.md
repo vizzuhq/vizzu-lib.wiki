@@ -30,7 +30,7 @@ We'd very much appreciate your help in the following:
 * Integrations for different software
 * Connectors to data sources, databases
 
-See [[#planned-bindingsintegrations]].
+See [planned bindings and integrations](#planned-bindingsintegrations).
 
 ## Issues
 
