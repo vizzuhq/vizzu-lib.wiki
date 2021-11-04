@@ -13,9 +13,9 @@ If you would like to discuss something or you have any questions or ideas please
 ### For Javascript developers
 
 Despite Vizzu's core being written in C++, there are a lot of ways you can contribute:
-* fix [issues](https://github.com/vizzuhq/vizzu-lib/wiki/Home/_edit#issues) with JS API
-* create [addons](https://github.com/vizzuhq/vizzu-lib/wiki/Home/_edit#planned-addons-js)
-* create [howtos](https://github.com/vizzuhq/vizzu-lib/wiki/Home/_edit#planned-exampleshowtos)
+* fix [issues](#issues) with JS API
+* create [addons](#planned-addons-js)
+* create [howtos](#planned-exampleshowtos)
 * or just build on Vizzu and create an app or dataviz. We'd love to see what you build and assist you along the way if you need any help.
 
 ### For C++ developers
