@@ -8,7 +8,7 @@ Below is a comprehensive list of tasks we want to do in the future.
 It is a good place to start if you want to contribute to Vizzu.
 In case you have something else in mind, that's awesome and we are very interested in hearing about it.
 
-If you would like to discuss something or you have any questions or ideas please contact us at our Slack #dev channel (see [Contact](README.md#contact)).
+If you would like to discuss something or you have any questions or ideas please contact us at our Slack #dev channel (see [Contact](https://github.com/vizzuhq/vizzu-lib#contact)).
 
 ### For Javascript developers
 
@@ -116,12 +116,10 @@ You can find information about how to work on the project in the following guide
 
 Feel free to fork the project and send us a pull request. Any contribution you make is greatly appreciated.
 
-If you have any questions regarding Vizzu development, contact us at our Slack #dev channel (see [Contact](README.md#contact)).
-
 # Nightly builds 
 
 Vizzu uses a CI build environment. The builds are available on the following URLs. 
-However you should use these only for development purposes since they are subject to
+However, you should use these only for development purposes since they are subject to
 frequent and sometimes unstable changes.
 
 * build from the HEAD commit of the main branch: 
