@@ -20,7 +20,7 @@ Despite Vizzu's core being written in C++, there are a lot of ways you can contr
 
 ### For C++ developers
 
-Check out or [roadmap](#road-map-core) for planned features.
+Check out our [roadmap](#road-map-core) for planned features.
 
 ### Other
 
