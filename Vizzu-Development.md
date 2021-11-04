@@ -1,6 +1,6 @@
 This page contains information for contributors. If you are looking for information about how to use Vizzu, please visit our [documentation site](https://lib.vizzuhq.com).
 
-**Welcome Vizzu Contributor!**
+# Welcome Vizzu Contributor!
 
 Our [Roadmap page](Roadmap) is a comprehensive list of tasks we want to do in the future.  
 It is a good place to start if you want to contribute to Vizzu.
