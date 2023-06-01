@@ -7,6 +7,22 @@ It is a good place to start if you want to contribute to Vizzu.
 In case you have something else in mind, that's awesome and we are very interested in hearing about it.
 
 If you would like to discuss something or you have any questions or ideas please contact us at our Slack #dev channel (see [Contact](https://github.com/vizzuhq/vizzu-lib#contact)).
+# Issues
+
+You can find our open issues in the project's [issue tracker](https://github.com/vizzuhq/vizzu-lib/issues).
+Please let us know if you find any issues or have any feature requests there. 
+
+# Developer guides
+
+You can find information about how to work on the project in the following guides:
+
+- ### [Building the project >](https://github.com/vizzuhq/vizzu-lib/blob/main/project/build.md)
+- ### [Testing the project >](https://github.com/vizzuhq/vizzu-lib/blob/main/test/test.md)
+- ### [Generating documentation >](https://github.com/vizzuhq/vizzu-lib/blob/main/docs/build.md)
+
+Feel free to fork the project and send us a pull request. Any contribution you make is greatly appreciated.
+
+# Opportunities for Contribution
 
 ## For Javascript developers
 
@@ -29,21 +45,6 @@ We'd very much appreciate your help in the following:
 * Connectors to data sources, databases
 
 See [planned bindings and integrations](Roadmap#planned-bindingsintegrations).
-
-# Issues
-
-You can find our open issues in the project's [issue tracker](https://github.com/vizzuhq/vizzu-lib/issues).
-Please let us know if you find any issues or have any feature requests there. 
-
-# Developer guides
-
-You can find information about how to work on the project in the following guides:
-
-* [Building the project](https://github.com/vizzuhq/vizzu-lib/blob/main/project/build.md)
-* [Testing the project](https://github.com/vizzuhq/vizzu-lib/blob/main/test/test.md)
-* [Generating documentation](https://github.com/vizzuhq/vizzu-lib/blob/main/docs/build.md)
-
-Feel free to fork the project and send us a pull request. Any contribution you make is greatly appreciated.
 
 # Nightly builds 
 
