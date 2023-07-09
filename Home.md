@@ -18,7 +18,7 @@ You can find information about how to work on the project in the following guide
 
 - ### [Building the project >](https://github.com/vizzuhq/vizzu-lib/blob/main/project/build.md)
 - ### [Testing the project >](https://github.com/vizzuhq/vizzu-lib/blob/main/test/test.md)
-- ### [Generating documentation >](https://github.com/vizzuhq/vizzu-lib/blob/main/docs/build.md)
+- ### [Generating documentation >](https://github.com/vizzuhq/vizzu-lib-doc/)
 
 Feel free to fork the project and send us a pull request. Any contribution you make is greatly appreciated.
 
