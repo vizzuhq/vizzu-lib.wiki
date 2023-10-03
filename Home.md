@@ -16,8 +16,7 @@ Please let us know if you find any issues or have any feature requests there.
 
 You can find information about how to work on the project in the following guides:
 
-- ### [Building the project >](https://github.com/vizzuhq/vizzu-lib/blob/main/project/build.md)
-- ### [Testing the project >](https://github.com/vizzuhq/vizzu-lib/blob/main/test/test.md)
+- ### [Building and testing the project >](https://github.com/vizzuhq/vizzu-lib/blob/main/CONTRIBUTING.md)
 - ### [Generating documentation >](https://github.com/vizzuhq/vizzu-lib-doc/)
 
 Feel free to fork the project and send us a pull request. Any contribution you make is greatly appreciated.
@@ -45,24 +44,3 @@ We'd very much appreciate your help in the following:
 * Connectors to data sources, databases
 
 See [planned bindings and integrations](Roadmap#planned-bindingsintegrations).
-
-# Nightly builds 
-
-Vizzu uses a CI build environment. The builds are available on the following URLs. 
-However, you should use these only for development purposes since they are subject to
-frequent and sometimes unstable changes.
-
-* build from the HEAD commit of the main branch: 
-  
-  https://vizzu-lib-main.storage.googleapis.com/lib/vizzu.js
-  
-  and the minified, boundled version:
-  
-  https://vizzu-lib-main.storage.googleapis.com/lib/vizzu.min.js
-  
-* all builds on the main branch of the past 30 days:
-  
-  https://vizzu-lib-main-sha.storage.googleapis.com/lib-HASH/vizzu.js
-  
-  where HASH is the first 7 character of the commit's git hash.
-
